@@ -1,0 +1,114 @@
+% From the project root: pdflatex -jobname=Fig3 Fig3-source.tex
+\documentclass{article}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,tikz}
+\begin{document}
+\setbox0=\hbox{\begin{tikzpicture}[x=3.0cm,y=2.8cm,font=\sffamily\footnotesize]
+\node[anchor=south west] at (-.05,1.65) {Bits per checkpoint};
+\draw[->] (0,0)--(3.12,0); \draw[->] (0,0)--(0,1.64);
+\node[anchor=north] at (1.5,-.135) {Mean rollback depth (events)};
+\draw ( 1,0)--(1,-.035) node[below] {1};
+\draw ( 2,0)--(2,-.035) node[below] {2};
+\draw ( 3,0)--(3,-.035) node[below] {3};
+\draw[gray!35] (0,0)--(3,0); \node[left] at (0,0) {0};
+\draw[gray!35] (0,0.5)--(3,0.5); \node[left] at (0,0.5) {0.5};
+\draw[gray!35] (0,1)--(3,1); \node[left] at (0,1) {1};
+\draw[gray!35] (0,1.5)--(3,1.5); \node[left] at (0,1.5) {1.5};
+\draw[black,solid,line width=.75pt] (0.00000,0.0000000) -- (0.01000,0.0052832) -- (0.03000,0.0158496) -- (0.10000,0.0528321) -- (0.15000,0.0792481) -- (0.30000,0.1584963) -- (0.60000,0.3169925) -- (0.90000,0.4754888) -- (1.20000,0.6339850) -- (1.50000,0.7924813) -- (1.80000,0.9509775) -- (2.10000,1.1094738) -- (2.40000,1.2679700) -- (2.70000,1.4264663) -- (2.97000,1.5691129) -- (3.00000,1.5849625);
+\fill[black] (0.00000,0.0000000) circle[radius=.68pt];
+\fill[black] (0.01000,0.0052832) circle[radius=.68pt];
+\fill[black] (0.03000,0.0158496) circle[radius=.68pt];
+\fill[black] (0.10000,0.0528321) circle[radius=.68pt];
+\fill[black] (0.15000,0.0792481) circle[radius=.68pt];
+\fill[black] (0.30000,0.1584963) circle[radius=.68pt];
+\fill[black] (0.60000,0.3169925) circle[radius=.68pt];
+\fill[black] (0.90000,0.4754888) circle[radius=.68pt];
+\fill[black] (1.20000,0.6339850) circle[radius=.68pt];
+\fill[black] (1.50000,0.7924813) circle[radius=.68pt];
+\fill[black] (1.80000,0.9509775) circle[radius=.68pt];
+\fill[black] (2.10000,1.1094738) circle[radius=.68pt];
+\fill[black] (2.40000,1.2679700) circle[radius=.68pt];
+\fill[black] (2.70000,1.4264663) circle[radius=.68pt];
+\fill[black] (2.97000,1.5691129) circle[radius=.68pt];
+\fill[black] (3.00000,1.5849625) circle[radius=.68pt];
+\draw[black,solid,line width=.75pt] (0.04,-0.4)--(0.24,-0.4);\node[right] at (0.24,-0.4) {$\alpha=0$};
+\draw[blue!75!black,dashed,line width=.75pt] (0.00000,0.0000000) -- (0.01000,0.0044185) -- (0.03000,0.0133288) -- (0.10000,0.0453156) -- (0.15000,0.0689712) -- (0.30000,0.1437628) -- (0.60000,0.2999715) -- (0.90000,0.4584677) -- (1.20000,0.6169640) -- (1.50000,0.7754602) -- (1.80000,0.9339565) -- (2.10000,1.0924527) -- (2.40000,1.2509490) -- (2.70000,1.4094452) -- (2.97000,1.5520919) -- (3.00000,1.5679415);
+\fill[blue!75!black] (0.00000,0.0000000) circle[radius=.68pt];
+\fill[blue!75!black] (0.01000,0.0044185) circle[radius=.68pt];
+\fill[blue!75!black] (0.03000,0.0133288) circle[radius=.68pt];
+\fill[blue!75!black] (0.10000,0.0453156) circle[radius=.68pt];
+\fill[blue!75!black] (0.15000,0.0689712) circle[radius=.68pt];
+\fill[blue!75!black] (0.30000,0.1437628) circle[radius=.68pt];
+\fill[blue!75!black] (0.60000,0.2999715) circle[radius=.68pt];
+\fill[blue!75!black] (0.90000,0.4584677) circle[radius=.68pt];
+\fill[blue!75!black] (1.20000,0.6169640) circle[radius=.68pt];
+\fill[blue!75!black] (1.50000,0.7754602) circle[radius=.68pt];
+\fill[blue!75!black] (1.80000,0.9339565) circle[radius=.68pt];
+\fill[blue!75!black] (2.10000,1.0924527) circle[radius=.68pt];
+\fill[blue!75!black] (2.40000,1.2509490) circle[radius=.68pt];
+\fill[blue!75!black] (2.70000,1.4094452) circle[radius=.68pt];
+\fill[blue!75!black] (2.97000,1.5520919) circle[radius=.68pt];
+\fill[blue!75!black] (3.00000,1.5679415) circle[radius=.68pt];
+\draw[blue!75!black,dashed,line width=.75pt] (1.06,-0.4)--(1.26,-0.4);\node[right] at (1.26,-0.4) {$\alpha=1/4$};
+\draw[green!48!black,dotted,line width=.75pt] (0.00000,0.0000000) -- (0.01000,0.0035431) -- (0.03000,0.0107528) -- (0.10000,0.0370454) -- (0.15000,0.0564417) -- (0.30000,0.1178087) -- (0.60000,0.2576828) -- (0.90000,0.4083499) -- (1.20000,0.5655418) -- (1.50000,0.7240381) -- (1.80000,0.8825343) -- (2.10000,1.0410306) -- (2.40000,1.1995268) -- (2.70000,1.3580231) -- (2.97000,1.5006697) -- (3.00000,1.5165193);
+\fill[green!48!black] (0.00000,0.0000000) circle[radius=.68pt];
+\fill[green!48!black] (0.01000,0.0035431) circle[radius=.68pt];
+\fill[green!48!black] (0.03000,0.0107528) circle[radius=.68pt];
+\fill[green!48!black] (0.10000,0.0370454) circle[radius=.68pt];
+\fill[green!48!black] (0.15000,0.0564417) circle[radius=.68pt];
+\fill[green!48!black] (0.30000,0.1178087) circle[radius=.68pt];
+\fill[green!48!black] (0.60000,0.2576828) circle[radius=.68pt];
+\fill[green!48!black] (0.90000,0.4083499) circle[radius=.68pt];
+\fill[green!48!black] (1.20000,0.5655418) circle[radius=.68pt];
+\fill[green!48!black] (1.50000,0.7240381) circle[radius=.68pt];
+\fill[green!48!black] (1.80000,0.8825343) circle[radius=.68pt];
+\fill[green!48!black] (2.10000,1.0410306) circle[radius=.68pt];
+\fill[green!48!black] (2.40000,1.1995268) circle[radius=.68pt];
+\fill[green!48!black] (2.70000,1.3580231) circle[radius=.68pt];
+\fill[green!48!black] (2.97000,1.5006697) circle[radius=.68pt];
+\fill[green!48!black] (3.00000,1.5165193) circle[radius=.68pt];
+\draw[green!48!black,dotted,line width=.75pt] (2.08,-0.4)--(2.2800000000000002,-0.4);\node[right] at (2.2800000000000002,-0.4) {$\alpha=1/2$};
+\draw[orange!83!black,dash dot,line width=.75pt] (0.00000,0.0000000) -- (0.01000,0.0025005) -- (0.03000,0.0075852) -- (0.10000,0.0263328) -- (0.15000,0.0407367) -- (0.30000,0.0893796) -- (0.60000,0.2008579) -- (0.90000,0.3350749) -- (1.20000,0.4850580) -- (1.50000,0.6360274) -- (1.80000,0.7940690) -- (2.10000,0.9525652) -- (2.40000,1.1110615) -- (2.70000,1.2695577) -- (2.97000,1.4122043) -- (3.00000,1.4280540);
+\fill[orange!83!black] (0.00000,0.0000000) circle[radius=.68pt];
+\fill[orange!83!black] (0.01000,0.0025005) circle[radius=.68pt];
+\fill[orange!83!black] (0.03000,0.0075852) circle[radius=.68pt];
+\fill[orange!83!black] (0.10000,0.0263328) circle[radius=.68pt];
+\fill[orange!83!black] (0.15000,0.0407367) circle[radius=.68pt];
+\fill[orange!83!black] (0.30000,0.0893796) circle[radius=.68pt];
+\fill[orange!83!black] (0.60000,0.2008579) circle[radius=.68pt];
+\fill[orange!83!black] (0.90000,0.3350749) circle[radius=.68pt];
+\fill[orange!83!black] (1.20000,0.4850580) circle[radius=.68pt];
+\fill[orange!83!black] (1.50000,0.6360274) circle[radius=.68pt];
+\fill[orange!83!black] (1.80000,0.7940690) circle[radius=.68pt];
+\fill[orange!83!black] (2.10000,0.9525652) circle[radius=.68pt];
+\fill[orange!83!black] (2.40000,1.1110615) circle[radius=.68pt];
+\fill[orange!83!black] (2.70000,1.2695577) circle[radius=.68pt];
+\fill[orange!83!black] (2.97000,1.4122043) circle[radius=.68pt];
+\fill[orange!83!black] (3.00000,1.4280540) circle[radius=.68pt];
+\draw[orange!83!black,dash dot,line width=.75pt] (0.04,-0.59)--(0.24,-0.59);\node[right] at (0.24,-0.59) {$\alpha=3/4$};
+\draw[violet!85!black,dash pattern=on 5pt off 1pt on .6pt off 1pt on .6pt off 1pt,line width=.75pt] (0.00000,0.0000000) -- (0.01000,0.0015281) -- (0.03000,0.0046338) -- (0.10000,0.0160631) -- (0.15000,0.0248201) -- (0.30000,0.0548246) -- (0.60000,0.1382974) -- (0.90000,0.2419947) -- (1.20000,0.3690476) -- (1.50000,0.5183065) -- (1.80000,0.6683065) -- (2.10000,0.8199731) -- (2.40000,0.9784693) -- (2.70000,1.1369656) -- (2.97000,1.2796122) -- (3.00000,1.2954618);
+\fill[violet!85!black] (0.00000,0.0000000) circle[radius=.68pt];
+\fill[violet!85!black] (0.01000,0.0015281) circle[radius=.68pt];
+\fill[violet!85!black] (0.03000,0.0046338) circle[radius=.68pt];
+\fill[violet!85!black] (0.10000,0.0160631) circle[radius=.68pt];
+\fill[violet!85!black] (0.15000,0.0248201) circle[radius=.68pt];
+\fill[violet!85!black] (0.30000,0.0548246) circle[radius=.68pt];
+\fill[violet!85!black] (0.60000,0.1382974) circle[radius=.68pt];
+\fill[violet!85!black] (0.90000,0.2419947) circle[radius=.68pt];
+\fill[violet!85!black] (1.20000,0.3690476) circle[radius=.68pt];
+\fill[violet!85!black] (1.50000,0.5183065) circle[radius=.68pt];
+\fill[violet!85!black] (1.80000,0.6683065) circle[radius=.68pt];
+\fill[violet!85!black] (2.10000,0.8199731) circle[radius=.68pt];
+\fill[violet!85!black] (2.40000,0.9784693) circle[radius=.68pt];
+\fill[violet!85!black] (2.70000,1.1369656) circle[radius=.68pt];
+\fill[violet!85!black] (2.97000,1.2796122) circle[radius=.68pt];
+\fill[violet!85!black] (3.00000,1.2954618) circle[radius=.68pt];
+\draw[violet!85!black,dash pattern=on 5pt off 1pt on .6pt off 1pt on .6pt off 1pt,line width=.75pt] (1.06,-0.59)--(1.26,-0.59);\node[right] at (1.26,-0.59) {$\alpha=1$};
+\end{tikzpicture}}
+\setbox2=\hbox{\kern.5pt\raise\dp0\box0\kern.5pt}
+\pdfpagewidth=\wd2
+\pdfpageheight=\dimexpr\ht2+\dp2+1pt\relax
+\pdfhorigin=0pt
+\pdfvorigin=0pt
+\shipout\vbox{\kern.5pt\box2\kern.5pt}
+\end{document}

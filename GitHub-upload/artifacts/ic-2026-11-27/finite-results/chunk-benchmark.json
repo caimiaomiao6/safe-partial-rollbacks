@@ -1,0 +1,38 @@
+{
+  "seed": 20261123,
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "timing": "one run; excludes input generation, file loading and checking",
+  "cases": [
+    {
+      "artifact": "code-w4-k2-b0-n2-T2.json",
+      "chunks": 100000,
+      "checkpoints": 200000,
+      "logical_bits": 300000,
+      "padded_bytes": 100000,
+      "encoding_seconds": 0.05441809992771596,
+      "decoding_seconds": 0.059628000017255545,
+      "code_json_bytes": 270
+    },
+    {
+      "artifact": "code-w4-k2-b0-n4-T4.json",
+      "chunks": 100000,
+      "checkpoints": 400000,
+      "logical_bits": 600000,
+      "padded_bytes": 100000,
+      "encoding_seconds": 0.06920680007897317,
+      "decoding_seconds": 0.09319819998927414,
+      "code_json_bytes": 4156
+    },
+    {
+      "artifact": "code-w4-k2-b0-n6-T6.json",
+      "chunks": 100000,
+      "checkpoints": 600000,
+      "logical_bits": 800000,
+      "padded_bytes": 100000,
+      "encoding_seconds": 0.08980850002262741,
+      "decoding_seconds": 0.12530219997279346,
+      "code_json_bytes": 145296
+    }
+  ]
+}

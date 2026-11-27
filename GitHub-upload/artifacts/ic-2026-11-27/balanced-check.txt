@@ -1,0 +1,2 @@
+{'format': 'balanced-fork-profile-v1', 'seed': 20261123, 'python': '3.12.14', 'platform': 'Windows-11-10.0.26200-SP0', 'processor': 'AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD', 'brute_cases': 6370, 'dp_cases': 6770, 'alternative_tie_profiles': 0, 'saved_codes_cross_checked': 20, 'scope': 'Only rectangle volume and a maximizing profile; no large codebook constructed. Timings are one run.'}
+Large profiles: 9 maximum seconds: 0.04141950001940131

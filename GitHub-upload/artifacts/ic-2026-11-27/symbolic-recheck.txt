@@ -1,0 +1,2 @@
+Checked 162 regenerated instances, exact bounds, command safety and saved counterexamples.
+Small truth-table and complete-word checks reproduced: {'nonempty_cells': 448, 'empty_cells_rejected': 128, 'residual_prefix_checks': 695, 'common_words_checked': 880, 'intersection_ablation_unsafe_cells': 48}

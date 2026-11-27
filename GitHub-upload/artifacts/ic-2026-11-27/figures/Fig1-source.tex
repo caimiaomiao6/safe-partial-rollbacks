@@ -1,0 +1,31 @@
+% From the project root: pdflatex -jobname=Fig1 Fig1-source.tex
+\documentclass{article}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,tikz}
+\begin{document}
+\setbox0=\hbox{\begin{tikzpicture}[x=.023cm,y=.023cm]
+\node[font=\sffamily\fontsize{8.7}{10.5}\selectfont,inner sep=0pt] at (145.00,-13.00) {Checkpoint 1};
+\draw[draw={rgb,255:red,102;green,126;blue,129},line width=0.728pt] (145.00,-103.00) -- (105.00,-52.00);
+\draw[draw={rgb,255:red,102;green,126;blue,129},line width=0.728pt] (145.00,-103.00) -- (185.00,-52.00);
+\filldraw[draw=gray,fill={rgb,255:red,238;green,240;blue,241}] (145.00,-103.00) circle[radius=12];
+\node[font=\sffamily\fontsize{8}{9.6}\selectfont,inner sep=0pt] at (145.00,-103.00) {r};
+\filldraw[draw=gray,fill={rgb,255:red,200;green,230;blue,223}] (105.00,-52.00) circle[radius=12];
+\node[font=\sffamily\fontsize{8}{9.6}\selectfont,inner sep=0pt] at (105.00,-52.00) {a};
+\filldraw[draw=gray,fill={rgb,255:red,243;green,223;blue,189}] (185.00,-52.00) circle[radius=12];
+\node[font=\sffamily\fontsize{8}{9.6}\selectfont,inner sep=0pt] at (185.00,-52.00) {b};
+\node[font=\sffamily\fontsize{8.7}{10.5}\selectfont,inner sep=0pt] at (385.00,-13.00) {Checkpoint 2};
+\draw[draw={rgb,255:red,102;green,126;blue,129},line width=0.728pt] (385.00,-103.00) -- (345.00,-52.00);
+\draw[draw={rgb,255:red,102;green,126;blue,129},line width=0.728pt] (385.00,-103.00) -- (425.00,-52.00);
+\filldraw[draw=gray,fill={rgb,255:red,238;green,240;blue,241}] (385.00,-103.00) circle[radius=12];
+\node[font=\sffamily\fontsize{8}{9.6}\selectfont,inner sep=0pt] at (385.00,-103.00) {r};
+\filldraw[draw=gray,fill={rgb,255:red,200;green,230;blue,223}] (345.00,-52.00) circle[radius=12];
+\node[font=\sffamily\fontsize{8}{9.6}\selectfont,inner sep=0pt] at (345.00,-52.00) {a};
+\filldraw[draw=gray,fill={rgb,255:red,243;green,223;blue,189}] (425.00,-52.00) circle[radius=12];
+\node[font=\sffamily\fontsize{8}{9.6}\selectfont,inner sep=0pt] at (425.00,-52.00) {c};\end{tikzpicture}}
+\setbox2=\hbox{\kern.5pt\raise\dp0\box0\kern.5pt}
+\pdfpagewidth=\wd2
+\pdfpageheight=\dimexpr\ht2+\dp2+1pt\relax
+\pdfhorigin=0pt
+\pdfvorigin=0pt
+\shipout\vbox{\kern.5pt\box2\kern.5pt}
+\end{document}

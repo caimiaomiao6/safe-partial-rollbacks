@@ -1,0 +1,50 @@
+% From the project root: pdflatex -jobname=Fig2 Fig2-source.tex
+\documentclass{article}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,tikz}
+\begin{document}
+\setbox0=\hbox{\begin{tikzpicture}[x=.023cm,y=.023cm]
+\draw[draw={rgb,255:red,181;green,194;blue,196},line width=0.338pt] (76.00,-133.00) -- (444.00,-133.00);
+\node[font=\sffamily\fontsize{8}{9.6}\selectfont,inner sep=0pt] at (55.00,-133.00) {0};
+\draw[draw={rgb,255:red,181;green,194;blue,196},line width=0.338pt] (76.00,-85.50) -- (444.00,-85.50);
+\node[font=\sffamily\fontsize{8}{9.6}\selectfont,inner sep=0pt] at (55.00,-85.50) {0.5};
+\draw[draw={rgb,255:red,181;green,194;blue,196},line width=0.338pt] (76.00,-38.00) -- (444.00,-38.00);
+\node[font=\sffamily\fontsize{8}{9.6}\selectfont,inner sep=0pt] at (55.00,-38.00) {1};
+\draw[draw={rgb,255:red,70;green,94;blue,100},line width=0.728pt] (76.00,-133.00) -- (76.00,-137.00);
+\node[font=\sffamily\fontsize{8}{9.6}\selectfont,inner sep=0pt] at (76.00,-147.00) {0};
+\draw[draw={rgb,255:red,70;green,94;blue,100},line width=0.728pt] (168.00,-133.00) -- (168.00,-137.00);
+\node[font=\sffamily\fontsize{8}{9.6}\selectfont,inner sep=0pt] at (168.00,-147.00) {4};
+\draw[draw={rgb,255:red,70;green,94;blue,100},line width=0.728pt] (260.00,-133.00) -- (260.00,-137.00);
+\node[font=\sffamily\fontsize{8}{9.6}\selectfont,inner sep=0pt] at (260.00,-147.00) {8};
+\draw[draw={rgb,255:red,70;green,94;blue,100},line width=0.728pt] (352.00,-133.00) -- (352.00,-137.00);
+\node[font=\sffamily\fontsize{8}{9.6}\selectfont,inner sep=0pt] at (352.00,-147.00) {12};
+\draw[draw={rgb,255:red,70;green,94;blue,100},line width=0.728pt] (444.00,-133.00) -- (444.00,-137.00);
+\node[font=\sffamily\fontsize{8}{9.6}\selectfont,inner sep=0pt] at (444.00,-147.00) {16};
+\node[font=\sffamily\fontsize{8}{9.6}\selectfont,inner sep=0pt] at (120.00,-14.00) {Bits per checkpoint};
+\node[font=\sffamily\fontsize{8}{9.6}\selectfont,inner sep=0pt] at (350.00,-161.00) {Compulsory chain length};
+\draw[draw={rgb,255:red,155;green,104;blue,33},line width=1.352pt,dashed] (76.00,-38.00) -- (444.00,-38.00);
+\node[font=\sffamily\fontsize{8}{9.6}\selectfont,inner sep=0pt] at (483.00,-38.00) {Hard};
+\draw[draw={rgb,255:red,28;green,116;blue,104},line width=1.3pt] (76.00,-38.00) -- (99.00,-38.00);
+\draw[draw={rgb,255:red,28;green,116;blue,104},line width=1.3pt] (99.00,-38.00) -- (122.00,-38.00);
+\draw[draw={rgb,255:red,28;green,116;blue,104},line width=1.3pt] (122.00,-38.00) -- (145.00,-49.82);
+\draw[draw={rgb,255:red,28;green,116;blue,104},line width=1.3pt] (145.00,-49.82) -- (168.00,-60.21);
+\draw[draw={rgb,255:red,28;green,116;blue,104},line width=1.3pt] (168.00,-60.21) -- (191.00,-68.30);
+\draw[draw={rgb,255:red,28;green,116;blue,104},line width=1.3pt] (191.00,-68.30) -- (214.00,-74.77);
+\draw[draw={rgb,255:red,28;green,116;blue,104},line width=1.3pt] (214.00,-74.77) -- (237.00,-80.07);
+\draw[draw={rgb,255:red,28;green,116;blue,104},line width=1.3pt] (237.00,-80.07) -- (260.00,-84.48);
+\draw[draw={rgb,255:red,28;green,116;blue,104},line width=1.3pt] (260.00,-84.48) -- (283.00,-88.21);
+\draw[draw={rgb,255:red,28;green,116;blue,104},line width=1.3pt] (283.00,-88.21) -- (306.00,-91.41);
+\draw[draw={rgb,255:red,28;green,116;blue,104},line width=1.3pt] (306.00,-91.41) -- (329.00,-94.18);
+\draw[draw={rgb,255:red,28;green,116;blue,104},line width=1.3pt] (329.00,-94.18) -- (352.00,-96.61);
+\draw[draw={rgb,255:red,28;green,116;blue,104},line width=1.3pt] (352.00,-96.61) -- (375.00,-98.75);
+\draw[draw={rgb,255:red,28;green,116;blue,104},line width=1.3pt] (375.00,-98.75) -- (398.00,-100.65);
+\draw[draw={rgb,255:red,28;green,116;blue,104},line width=1.3pt] (398.00,-100.65) -- (421.00,-102.35);
+\draw[draw={rgb,255:red,28;green,116;blue,104},line width=1.3pt] (421.00,-102.35) -- (444.00,-103.89);
+\node[font=\sffamily\fontsize{8}{9.6}\selectfont,inner sep=0pt] at (485.00,-103.89) {Mean};\end{tikzpicture}}
+\setbox2=\hbox{\kern.5pt\raise\dp0\box0\kern.5pt}
+\pdfpagewidth=\wd2
+\pdfpageheight=\dimexpr\ht2+\dp2+1pt\relax
+\pdfhorigin=0pt
+\pdfvorigin=0pt
+\shipout\vbox{\kern.5pt\box2\kern.5pt}
+\end{document}
