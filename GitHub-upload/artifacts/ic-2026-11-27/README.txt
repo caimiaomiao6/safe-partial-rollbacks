@@ -145,9 +145,12 @@ in the companion LaTeX-source.zip archive, at the top directory level.
 The public artifact also supplies these sources in its figures/ directory.
 
 PROVENANCE AND LIMITATIONS
-The complete artifact is intended for the following versioned directory:
-https://github.com/caimiaomiao6/safe-partial-rollbacks/tree/main/artifacts/ic-2026-11-27
-Use the immutable commit URL cited by the manuscript to retrieve its exact version.
+The complete artifact is published in the following directory:
+https://github.com/caimiaomiao6/safe-partial-rollbacks/tree/main/GitHub-upload/artifacts/ic-2026-11-27
+The supplementary README records the deposited snapshot. The manuscript links
+to the project repository. Documentation paths were corrected on 1 December
+2026 without changing programs or experimental results. SHA256SUMS.json has
+been updated for this README; all other content hashes are unchanged.
 This artifact contains the finite-block, balanced-allocation and symbolic-decoder
 additions as well as the earlier checks. The historical root files are preserved;
 their section numbers follow an earlier manuscript. No DOI is claimed.
